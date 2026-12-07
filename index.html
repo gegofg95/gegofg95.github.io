@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爆料探花精选 | 热点线索·深度观察·每日精选</title>
+<meta name="description" content="爆料探花精选是一个聚焦热点线索与深度观察的内容品牌，每日甄选值得关注的爆料与事件解析，为用户提供清晰、可信、有温度的资讯精选。">
+<meta name="keywords" content="爆料探花精选,爆料,探花精选,热点线索,深度观察,每日精选">
+<meta name="author" content="爆料探花精选">
+<meta property="og:title" content="爆料探花精选 | 热点线索·深度观察·每日精选">
+<meta property="og:description" content="爆料探花精选每日甄选热点线索与深度观察，帮你快速看懂事件来龙去脉。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12468f;
+  --brand-soft:#e8f0fe;
+  --accent:#f2704b;
+  --accent-soft:#fdeee8;
+  --ink:#152028;
+  --ink-2:#3d4b56;
+  --ink-3:#6a7883;
+  --line:#dde5ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,32,40,.08);
+  --shadow-hover:0 16px 40px rgba(21,32,40,.15);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f9bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.logo span small{display:block;font-size:.62rem;color:var(--ink-3);font-weight:500;letter-spacing:2px;line-height:1}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:999px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--ink);align-items:center;justify-content:center;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2f5e 0%,#1f6feb 55%,#3d8bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 320px at 82% 18%,rgba(242,112,75,.35),transparent 70%),
+             radial-gradient(500px 300px at 8% 90%,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,52px);
+  padding:clamp(40px,6vw,76px) 0 clamp(38px,5vw,64px);align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:1px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:6px 14px;border-radius:999px;margin:0 0 18px;font-weight:600;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 16px;letter-spacing:.5px;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd9c8}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.1rem);margin:0 0 26px;color:rgba(255,255,255,.9);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd9c8;outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,112,75,.4)}
+.btn-primary:hover{background:#e05f39}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:clamp(16px,3vw,34px);margin-top:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-16px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:14px 18px;box-shadow:var(--shadow);font-size:.84rem;line-height:1.5;max-width:220px;
+}
+.hero-badge strong{display:block;color:var(--brand-dark);font-size:.95rem}
+
+/* ticker */
+.ticker{background:#0f2233;color:#c9e0ff;font-size:.86rem;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-flex;gap:44px;padding:10px 0;animation:scroll 34s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker strong{color:#ffd9c8}
+.ticker span{display:inline-flex;gap:8px;align-items:center}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+.section{padding:clamp(42px,6vw,72px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3.4vw,40px)}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:5px 12px;border-radius:999px;margin-bottom:12px;
+}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.3;margin:0 0 12px;font-weight:800}
+h3{font-size:clamp(1.05rem,1.7vw,1.2rem);margin:0 0 10px;line-height:1.4}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.section-alt{background:#fff}
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d6f5}
+.card:focus-within{box-shadow:var(--shadow-hover);border-color:var(--brand)}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:12px;
+}
+.card p{margin:0 0 14px;color:var(--ink-2);font-size:.94rem}
+.card .meta{font-size:.8rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;
+  background:var(--accent-soft);color:#b3421f;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{display:none;padding:24px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* featured */
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,3vw,38px);align-items:center}
+.feature img{border-radius:var(--radius);aspect-ratio:16/11;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.feature-body p{color:var(--ink-2);font-size:.96rem;margin:0 0 14px}
+.pill-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px}
+.pill-list li{display:flex;gap:10px;font-size:.93rem;color:var(--ink-2)}
+.pill-list li::before{
+  content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* article list w/ like */
+.list{display:grid;gap:18px}
+.list-item{
+  display:grid;grid-template-columns:112px 1fr auto;gap:clamp(14px,2vw,22px);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.list-item:hover{box-shadow:var(--shadow-hover);border-color:#c3d6f5;transform:translateY(-2px)}
+.list-item img{width:112px;height:84px;object-fit:cover;border-radius:10px}
+.list-item h3{margin:0 0 6px;font-size:1rem}
+.list-item p{margin:0 0 6px;font-size:.86rem;color:var(--ink-3)}
+.list-item .meta{font-size:.76rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;
+  font-size:.84rem;font-weight:700;color:var(--ink-2);display:inline-flex;gap:8px;align-items:center;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:#b3421f;background:var(--accent-soft)}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.like-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.like-btn.is-liked:hover{background:#e05f39;color:#fff}
+
+/* insight blocks */
+.insight{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+.insight .card{display:flex;flex-direction:column}
+.insight .card .card-foot{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.link-btn{
+  background:none;border:none;padding:0;font:inherit;font-size:.86rem;font-weight:700;color:var(--brand-dark);
+  cursor:pointer;display:inline-flex;gap:6px;align-items:center;
+}
+.link-btn:hover{text-decoration:underline;color:var(--brand)}
+.link-btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  text-align:center;padding:0 0 20px;transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;margin-bottom:14px}
+.person h3{font-size:1rem;margin:0 0 4px;padding:0 14px}
+.person p{font-size:.82rem;color:var(--ink-3);margin:0 0 12px;padding:0 14px}
+.person .link-btn{padding:0 14px}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;font-size:.98rem;
+  padding:16px 48px 16px 18px;cursor:pointer;position:relative;color:var(--ink);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.3rem;font-weight:600;transition:transform .2s;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-item.is-open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 18px 18px;color:var(--ink-2);font-size:.92rem}
+.faq-item.is-open .faq-a{max-height:280px}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#12468f,#1f6feb 60%,#3d8bff);
+  color:#fff;border-radius:22px;padding:clamp(28px,4.5vw,52px);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(20px,3vw,40px);align-items:center;
+  box-shadow:0 20px 50px rgba(18,70,143,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);margin:0 0 20px;font-size:.96rem}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;min-width:0;border:none;border-radius:999px;padding:13px 20px;font:inherit;font-size:.92rem;
+  color:var(--ink);background:#fff;
+}
+.subscribe input:focus{outline:3px solid #ffd9c8;outline-offset:2px}
+.subscribe .btn-primary{box-shadow:none}
+.form-msg{font-size:.86rem;margin:12px 0 0;min-height:1.3em;color:#ffd9c8;font-weight:600}
+
+/* footer */
+.site-footer{background:#0d1a26;color:#a9bccb;padding:clamp(36px,5vw,60px) 0 26px;margin-top:clamp(36px,5vw,60px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px);margin-bottom:32px}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 12px}
+.site-footer p{font-size:.86rem;line-height:1.8;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.86rem}
+.site-footer a{color:#a9bccb}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #1f3245;padding-top:18px;font-size:.8rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#152028;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:300;display:none;place-items:center;padding:20px;
+  background:rgba(13,26,38,.6);backdrop-filter:blur(4px);
+}
+.modal.is-open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:clamp(22px,3vw,32px);
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;max-height:85vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 10px}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin:0 0 16px}
+.modal-close{
+  position:absolute;right:14px;top:12px;border:none;background:var(--bg);width:34px;height:34px;
+  border-radius:50%;cursor:pointer;font-size:1.1rem;color:var(--ink-2);
+}
+.modal-close:hover{background:var(--line)}
+.author-row{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.author-row img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.author-row strong{display:block;font-size:1rem}
+.author-row span{font-size:.82rem;color:var(--ink-3)}
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:150;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;transition:transform .18s,background .18s;
+}
+.back-top:hover{background:var(--brand-soft);transform:translateY(-3px)}
+.back-top.is-show{display:grid}
+.back-top:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:10px 16px 16px;flex-direction:column;gap:4px;
+    box-shadow:0 18px 30px rgba(21,32,40,.12);
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:12px 14px;border-radius:10px}
+  .nav-toggle{display:flex}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.insight{grid-template-columns:1fr}
+  .list-item{grid-template-columns:88px 1fr;position:relative;padding-bottom:52px}
+  .list-item img{width:88px;height:70px}
+  .list-item .like-btn{position:absolute;right:14px;bottom:12px}
+  .people{grid-template-columns:1fr 1fr}
+  .hero-badge{position:static;margin-top:14px;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+}
+@media (max-width:480px){
+  .people{grid-template-columns:1fr}
+  .chips{gap:8px}
+  .chip{padding:7px 14px;font-size:.82rem}
+  .list-item{grid-template-columns:1fr;padding-bottom:14px}
+  .list-item img{width:100%;height:150px}
+  .list-item .like-btn{position:static;margin-top:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="爆料探花精选 首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      <span>爆料探花精选<small>BAOLIAO TANHUA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#picks">每日精选</a>
+      <a href="#insight">深度观察</a>
+      <a href="#people">线索人物</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span><strong>线索速递</strong> 城市街区更新的现场记录引发关注</span>
+    <span><strong>精选观察</strong> 一份行业报告背后的三种解读路径</span>
+    <span><strong>今日提醒</strong> 面对未经核实的爆料，先看来源再谈判断</span>
+    <span><strong>线索速递</strong> 城市街区更新的现场记录引发关注</span>
+    <span><strong>精选观察</strong> 一份行业报告背后的三种解读路径</span>
+    <span><strong>今日提醒</strong> 面对未经核实的爆料，先看来源再谈判断</span>
+  </div>
+</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <p class="hero-tag"><i></i>每日更新 · 线索甄选 · 深度解读</p>
+        <h1>爆料探花精选</h1>
+        <p class="lead">一个专注热点线索与深度观察的内容品牌。我们把纷杂的爆料重新梳理成可读、可查、可讨论的精选内容，帮你在信息潮水里更快找到值得停留的那一页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览今日精选</a>
+          <a class="btn btn-ghost" href="#insight">看深度观察</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,260+</strong><span>累计精选条目</span></div>
+          <div><strong>18</strong><span>覆盖观察领域</span></div>
+          <div><strong>06:30</strong><span>每日晨间更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="爆料探花精选编辑部在晨光中整理热点线索与新闻剪报">
+        <div class="hero-badge">
+          <strong>编辑部手记</strong>
+          每条精选都有来源、有上下文、有边界。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DAILY PICKS</span>
+        <h2>每日精选：把线索讲清楚</h2>
+        <p>爆料探花精选坚持「先核实、再陈述、后判断」。下面这些条目覆盖城市生活、消费观察与公共议题，按主题筛选即可快速定位你关心的方向。</p>
+      </div>
+
+      <div class="chips" id="chipGroup" role="group" aria-label="按主题筛选精选条目">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市现场</button>
+        <button class="chip" data-filter="consume" aria-pressed="false">消费观察</button>
+        <button class="chip" data-filter="public" aria-pressed="false">公共议题</button>
+        <button class="chip" data-filter="tech" aria-pressed="false">技术趋势</button>
+      </div>
+
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card pick-card" data-cat="city">
+          <span class="num">01</span>
+          <span class="tag">城市现场</span>
+          <h3>老街区改造公示后的一周</h3>
+          <p>从公示栏前的讨论到商户微信群里的反馈，这条线索的价值不在情绪，而在于它把居民、商户与管理方三方的真实诉求摆上了同一张桌子。</p>
+          <div class="meta"><span>来源：现场走访</span><span>更新：12月3日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="consume">
+          <span class="num">02</span>
+          <span class="tag">消费观察</span>
+          <h3>一份涨价通知的三种读法</h3>
+          <p>同一张通知，消费者看到成本压力，从业者看到结构调整，观察者更关心它是否会传导到终端。我们把三种视角放在一起对照，结论比单看一方更稳。</p>
+          <div class="meta"><span>来源：公开信息</span><span>更新：12月2日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="public">
+          <span class="num">03</span>
+          <span class="tag">公共议题</span>
+          <h3>社区议事会的席位怎么排</h3>
+          <p>一场看似平常的议事会，席位安排透露出参与结构的变化。爆料探花精选梳理了近半年的会议记录，尝试还原讨论如何从分歧走向可执行方案。</p>
+          <div class="meta"><span>来源：会议记录</span><span>更新：12月2日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="tech">
+          <span class="num">04</span>
+          <span class="tag">技术趋势</span>
+          <h3>内容平台的推荐逻辑正在变慢</h3>
+          <p>从秒级刷新到按日更新，部分平台开始主动降低信息密度。对读者而言，这意味着更少但更长的内容；对创作者而言，这是一次选题节奏的重排。</p>
+          <div class="meta"><span>来源：行业访谈</span><span>更新：12月1日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="city">
+          <span class="num">05</span>
+          <span class="tag">城市现场</span>
+          <h3>早市搬迁之后，摊主们去了哪</h3>
+          <p>搬迁通知贴出后，最先变化的不是人流而是路线。我们跟着三位摊主走了一个早晨，记录下他们重新寻找客流的过程，也记录了周边居民的适应成本。</p>
+          <div class="meta"><span>来源：实地跟访</span><span>更新：12月1日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="consume">
+          <span class="num">06</span>
+          <span class="tag">消费观察</span>
+          <h3>退换货规则里被忽略的细节</h3>
+          <p>条款本身并不复杂，复杂的是它和实际场景之间的缝隙。我们把常见争议拆成五个小问题，逐一对应规则原文，方便你下次遇到时快速定位。</p>
+          <div class="meta"><span>来源：规则比对</span><span>更新：11月30日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="public">
+          <span class="num">07</span>
+          <span class="tag">公共议题</span>
+          <h3>一条公交线路调整背后的取舍</h3>
+          <p>线路缩短两站，通勤时间却减少。这份调整方案在征集意见阶段收到大量反馈，最终版本保留了夜间接驳。过程的透明度，往往比结果更值得记录。</p>
+          <div class="meta"><span>来源：公开征集</span><span>更新：11月30日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="tech">
+          <span class="num">08</span>
+          <span class="tag">技术趋势</span>
+          <h3>信息核验工具为什么越来越被需要</h3>
+          <p>当图片可以轻易被重新组合，判断来源就变成一项基础能力。本篇整理了四个普通人也能用上的核验路径，并附上使用场景与注意事项。</p>
+          <div class="meta"><span>来源：工具测评</span><span>更新：11月29日</span></div>
+        </article>
+        <article class="card pick-card" data-cat="city">
+          <span class="num">09</span>
+          <span class="tag">城市现场</span>
+          <h3>雨天排队的两小时，发生了什么</h3>
+          <p>队伍变长时，信息不足会被放大。这条线索的核心不是抱怨，而是现场引导与信息发布之间那几分钟的时间差，正是它决定了体验的好坏。</p>
+          <div class="meta"><span>来源：现场观察</span><span>更新：11月29日</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前主题下暂无精选条目，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="insight">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DEEP INSIGHT</span>
+        <h2>深度观察：从爆料到判断的四步</h2>
+        <p>爆料探花精选把「观察」拆成可复用的方法：确认来源、补齐上下文、交叉验证、给出边界。下面的内容不是结论清单，而是可以带走的思考框架。</p>
+      </div>
+      <div class="insight">
+        <article class="card">
+          <h3>来源比情绪更早决定可信度</h3>
+          <p>一条线索最先暴露的信息，往往不是事实本身，而是它来自哪里。首发账号的历史、配图的时间戳、描述里可被验证的细节，构成判断的第一层。我们建议在看到激烈措辞之前，先花三十秒确认来源，这一步能过滤掉大量误读。</p>
+          <div class="card-foot">
+            <span class="tag">来源核验</span>
+            <button class="link-btn author-btn" data-author="lin" data-role="线索编辑">查看作者 →</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>上下文缺口是最常见的失真点</h3>
+          <p>同样一段视频，截取前后十秒可能得出相反结论。补齐上下文并不等于替任何一方辩护，而是让读者看到事件的完整时间线。爆料探花精选在整理条目时，会尽量标注缺失环节，而不是用推测填满。</p>
+          <div class="card-foot">
+            <span class="tag">上下文</span>
+            <button class="link-btn author-btn" data-author="zhou" data-role="观察主笔">查看作者 →</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>交叉验证：三处独立信息源</h3>
+          <p>单个信源再详细，也可能存在偏差。我们的做法是寻找至少三个互不依赖的信息出处，比较它们在关键细节上是否一致。若三处说法互相矛盾，内容会被标为「待核实」，而不是被当成定论发布。</p>
+          <div class="card-foot">
+            <span class="tag">交叉验证</span>
+            <button class="link-btn author-btn" data-author="chen" data-role="事实核查">查看作者 →</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>给判断留边界，比给结论更重要</h3>
+          <p>信息会更新，结论也应当允许被修正。爆料探花精选在每条精选末尾保留「观察边界」，说明当前信息能支持到什么程度、还有哪些未知。这种克制的表达，恰恰是对读者时间与注意力的尊重。</p>
+          <div class="card-foot">
+            <span class="tag">观察边界</span>
+            <button class="link-btn author-btn" data-author="wu" data-role="内容主编">查看作者 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1000&q=70" alt="爆料探花精选编辑在桌面整理线索卡片、报纸与笔记本">
+        <div class="feature-body">
+          <span class="eyebrow">EDITOR'S NOTE</span>
+          <h2>编辑部的一周：精选是怎么做出来的</h2>
+          <p>每天清晨六点半，爆料探花精选的编辑会先过一遍隔夜线索，标记出可验证与待补充的部分。上午进行来源联系与上下文检索，下午写成可读的条目，最后由事实核查同事逐条对照原文。</p>
+          <p>我们刻意不使用夸张标题，也不把「爆料」当作吸引点击的装饰词。对读者来说，真正有价值的是能带走的判断力，而不是一次短暂的情绪起伏。</p>
+          <ul class="pill-list">
+            <li>每条精选保留来源与更新时间，方便回溯。</li>
+            <li>存疑内容明确标注，不隐藏不确定性。</li>
+            <li>读者反馈会进入下一轮核查清单。</li>
+          </ul>
+          <button class="link-btn author-btn" data-author="editor" data-role="爆料探花精选编辑部">了解编辑部 →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="people">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">PEOPLE OF CLUES</span>
+        <h2>线索人物：把现场带到你面前</h2>
+        <p>这些人来自不同领域，共同点是愿意停下来多问一句「还有没有别的可能」。他们的记录构成了爆料探花精选最坚实的一层。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="线索编辑林澈的生活照，负责城市现场线索整理">
+          <h3>林澈</h3>
+          <p>线索编辑 · 城市现场</p>
+          <button class="link-btn author-btn" data-author="lin" data-role="线索编辑">查看简介 →</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=70" alt="观察主笔周宁的个人照片，长期关注消费与公共议题">
+          <h3>周宁</h3>
+          <p>观察主笔 · 消费议题</p>
+          <button class="link-btn author-btn" data-author="zhou" data-role="观察主笔">查看简介 →</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="事实核查员陈默的工作照，负责交叉验证信息出处">
+          <h3>陈默</h3>
+          <p>事实核查 · 交叉验证</p>
+          <button class="link-btn author-btn" data-author="chen" data-role="事实核查">查看简介 →</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=70" alt="内容主编吴澜的照片，负责精选选题与观察边界审定">
+          <h3>吴澜</h3>
+          <p>内容主编 · 选题审定</p>
+          <button class="link-btn author-btn" data-author="wu" data-role="内容主编">查看简介 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">MOST READ</span>
+        <h2>本周读者最常翻阅的精选</h2>
+        <p>点赞会即时更新，你可以用一次点击告诉我们哪条线索值得继续跟进。收藏与复制链接按钮放在每条的右侧，方便稍后再看。</p>
+      </div>
+      <div class="list" id="readList">
+        <article class="list-item">
+          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=400&q=70" alt="晨间新闻剪报与咖啡杯，对应信息核验主题精选">
+          <div>
+            <h3>信息核验四步法：普通人也能上手</h3>
+            <p>从图片反查到时间戳比对，四个可立即使用的核验动作。</p>
+            <div class="meta"><span>11月29日</span><span>阅读 8.2k</span></div>
+          </div>
+          <button class="like-btn" data-like="48" aria-pressed="false">♡ <span class="like-num">48</span></button>
+        </article>
+        <article class="list-item">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=70" alt="街区商铺与行人，对应老街区改造线索主题精选">
+          <div>
+            <h3>老街区改造公示后的一周</h3>
+            <p>居民、商户与管理方，三方诉求如何在同一张桌子上被听见。</p>
+            <div class="meta"><span>12月3日</span><span>阅读 6.7k</span></div>
+          </div>
+          <button class="like-btn" data-like="36" aria-pressed="false">♡ <span class="like-num">36</span></button>
+        </article>
+        <article class="list-item">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=70" alt="团队在会议桌旁讨论公共议题，对应社区议事会精选">
+          <div>
+            <h3>社区议事会的席位怎么排</h3>
+            <p>从会议记录还原一场讨论如何从分歧走向可执行方案。</p>
+            <div class="meta"><span>12月2日</span><span>阅读 5.9k</span></div>
+          </div>
+          <button class="like-btn" data-like="27" aria-pressed="false">♡ <span class="like-num">27</span></button>
+        </article>
+        <article class="list-item">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=400&q=70" alt="笔记本上的推荐逻辑分析笔记，对应内容平台趋势精选">
+          <div>
+            <h3>推荐逻辑变慢之后，创作者怎么选题</h3>
+            <p>信息密度下降带来的不只是阅读节奏变化，还有选题重排。</p>
+            <div class="meta"><span>12月1日</span><span>阅读 5.1k</span></div>
+          </div>
+          <button class="like-btn" data-like="19" aria-pressed="false">♡ <span class="like-num">19</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于爆料探花精选，你可能想知道</h2>
+        <p>点击问题展开答案。如果这里没有解决你的疑问，可以通过页脚的联系方式告诉我们。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爆料探花精选的内容从哪里来？</button>
+          <div class="faq-a"><p>主要来自公开信息、现场走访与读者提供的线索。每条内容在发布前都会标注来源类型，存疑部分会单独说明，而不是混在结论里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「精选」的标准是什么？</button>
+          <div class="faq-a"><p>我们看三点：是否包含可验证的信息、是否对读者判断有实际帮助、是否具备完整的上下文。满足这三点的线索，才会进入每日精选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果发现内容有误，怎么反馈？</button>
+          <div class="faq-a"><p>页面底部提供了反馈入口。提交时请附上可核查的出处，编辑部会在核实后更新条目，并在修订记录中注明变更时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的线索吗？</button>
+          <div class="faq-a"><p>可以。我们更欢迎带有时间、地点与可核查细节的线索描述。投稿后编辑部会先做初步核实，再决定是否进入精选流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅每日精选，把线索留在手边</h2>
+          <p>每天一封简短邮件，只放三条最值得读的爆料探花精选，附来源与观察边界。不做推送轰炸，随时可以退订。</p>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="subEmail" class="skip-link">邮箱地址</label>
+            <input id="subEmail" name="email" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅精选</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <p>想先了解我们的工作方式？点击下方按钮打开编辑部说明，或直接把本页链接复制给朋友。</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn btn-ghost author-btn" data-author="editor" data-role="爆料探花精选编辑部">编辑部说明</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>爆料探花精选</h3>
+        <p>专注热点线索与深度观察的内容品牌。我们相信，好的精选不是告诉你该想什么，而是让你更清楚地知道自己在看什么。</p>
+        <p>每日 06:30 更新 · 来源可回溯 · 结论有边界</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#picks">每日精选</a></li>
+          <li><a href="#insight">深度观察</a></li>
+          <li><a href="#people">线索人物</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观察主题</h3>
+        <ul>
+          <li><a href="#picks">城市现场</a></li>
+          <li><a href="#picks">消费观察</a></li>
+          <li><a href="#picks">公共议题</a></li>
+          <li><a href="#picks">技术趋势</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">订阅每日精选</a></li>
+          <li><a href="#join">读者线索投稿</a></li>
+          <li><a href="#faq">内容纠错反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爆料探花精选 · 内容仅供观察与讨论</span>
+      <span>爆料探花精选 · 每日精选 · 深度观察</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <div class="author-row">
+      <img id="modalImg" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="作者头像">
+      <div>
+        <strong id="modalName">林澈</strong>
+        <span id="modalRole">线索编辑</span>
+      </div>
+    </div>
+    <p id="modalText">负责城市现场线索的整理与核实，长期关注街区更新、公共空间与居民日常生活之间的关系。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  function updateActive(){
+    var pos = window.scrollY + 140, current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('is-active', i === current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2400);
+  }
+
+  /* tag filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .pick-card'));
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('is-active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = filter === 'all' || card.getAttribute('data-cat') === filter;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      empty.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+    var numEl = btn.querySelector('.like-num');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = liked ? base + 1 : base;
+      numEl.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item.is-open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('is-open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('is-open', !open);
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* author modal */
+  var authors = {
+    lin:{name:'林澈', role:'线索编辑 · 城市现场', img:'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70', text:'负责城市现场线索的整理与核实，长期关注街区更新、公共空间与居民日常生活之间的关系，主张「先到现场再下判断」。'},
+    zhou:{name:'周宁', role:'观察主笔 · 消费议题', img:'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70', text:'关注消费规则与日常选择，擅长把复杂的条款拆解成可读的小问题，写作原则是「少一点形容词，多一点原文」。'},
+    chen:{name:'陈默', role:'事实核查 · 交叉验证', img:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70', text:'负责信息来源的交叉验证，习惯为每一条结论寻找至少三个互不依赖的出处，并为存疑内容标注观察边界。'},
+    wu:{name:'吴澜', role:'内容主编 · 选题审定', img:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70', text:'负责每日精选的选题与终审，关注内容节奏与读者时间成本，主张「精选不是更多，而是更值得」。'},
+    editor:{name:'爆料探花精选编辑部', role:'内容团队', img:'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=120&q=70', text:'编辑部每天清晨整理线索、核对来源、撰写条目。我们保留来源与更新时间，也保留不确定性，让每一条精选都能被回溯与讨论。'}
+  };
+  var modal = document.getElementById('authorModal');
+  var modalName = document.getElementById('modalName');
+  var modalRole = document.getElementById('modalRole');
+  var modalText = document.getElementById('modalText');
+  var modalImg = document.getElementById('modalImg');
+  var lastFocus = null;
+
+  function openModal(key){
+    var info = authors[key] || authors.editor;
+    modalName.textContent = info.name;
+    modalRole.textContent = info.role;
+    modalText.textContent = info.text;
+    modalImg.src = info.img;
+    modalImg.alt = info.name + ' 的头像';
+    lastFocus = document.activeElement;
+    modal.classList.add('is-open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('is-open');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-author'));
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制，可以分享给朋友了');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* subscribe form */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('subEmail');
+    var val = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请填写一个有效的邮箱地址。';
+      subMsg.style.color = '#ffd9c8';
+      input.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，明早 06:30 你会收到第一封精选邮件。';
+    subMsg.style.color = '#c9f5d8';
+    showToast('订阅成功，感谢关注爆料探花精选');
+    subForm.reset();
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爆料探花精选",
+  "alternateName": "爆料探花精选 · 热点线索与深度观察",
+  "url": "https://example.com/",
+  "description": "爆料探花精选是聚焦热点线索与深度观察的内容品牌，每日甄选值得关注的爆料与事件解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "爆料探花精选",
+    "description": "专注热点线索与深度观察的内容团队",
+    "foundingDate": "2021"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
